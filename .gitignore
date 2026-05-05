@@ -2,6 +2,8 @@ __pycache__/
 *.pyc
 *.pyo
 .ipynb_checkpoints/
+reports/*
+!reports/figures/
 models/*.pkl
 models/*.h5
 models/*.joblib
